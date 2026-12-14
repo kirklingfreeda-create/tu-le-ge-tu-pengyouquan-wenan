@@ -1,0 +1,14 @@
+项目名称：兔了个朋友圈文案（YourWord）
+
+在线即时体验：
+https://solkxiaoattyu.github.io/Spill-My-Bunny-Thoughts/
+
+GitHub 源码仓库：
+https://github.com/solkxiaoattyu/Spill-My-Bunny-Thoughts
+
+访问检查（2026-12-10）：
+- 在线网站：HTTP 200
+- 页面标题：YourWord · 朋友圈文案
+- GitHub 仓库：公开，可访问
+
+文件夹根目录的“00_即时体验网站.url”可在 Windows 中双击打开在线演示。
